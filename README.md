@@ -14,6 +14,8 @@ Er. Rishabh Aryan and Manimozhi I (2026). "Riding the Wind Like Liezi: Re-Embody
 
 Related registered work: Er. Rishabh Aryan (2026). "Embodying Wu Wei and Ziran in Comptemporary Practice: Daoist Philosophical Principles Applied to a Hybrid CNN-BiLSTM-Attention Model for Spatiotemporal Wind Speed Forecasting-Insights from Indian SCADA Data, Chennai ARIMA/SARIMA Analysis, and African …" Government of India (Copyright Office), LD-34737/2026-CO.
 
+**More publications:** see the [Scholar Profile](https://rishabh-bgp.github.io/scholar-profile/).
+
 ## Method · 方法
 
 **WuWeiDL** is the reference implementation of my paper on a **turbulence-aware deep learning method for wind speed forecasting**: a Feng-Qi harmonic encoding of turbulence proxies drives a Wu Wei gate that turns attention down in turbulent conditions, blended with a temporal CNN and an LSTM. The paper proposes that a forecaster should "act less" when the wind is chaotic: a learned gate scales multi-head attention by turbulence intensity, trained with a regime-classification auxiliary loss and a gate-sparsity penalty. A related patent draft gates in the opposite direction; both are implemented (`--gate_mode patent`).
