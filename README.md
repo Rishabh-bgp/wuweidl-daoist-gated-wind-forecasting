@@ -14,7 +14,7 @@ Er. Rishabh Aryan and Manimozhi I (2026). "Riding the Wind Like Liezi: Re-Embody
 
 Related registered work: Er. Rishabh Aryan (2026). "Embodying Wu Wei and Ziran in Comptemporary Practice: Daoist Philosophical Principles Applied to a Hybrid CNN-BiLSTM-Attention Model for Spatiotemporal Wind Speed Forecasting-Insights from Indian SCADA Data, Chennai ARIMA/SARIMA Analysis, and African …" Government of India (Copyright Office), LD-34737/2026-CO.
 
-**More publications:** see the [Scholar Profile](https://rishabh-bgp.github.io/scholar-profile/).
+**Author · Scholar Profile:** [Rishabh Aryan](https://rishabh-bgp.github.io/scholar-profile/)
 
 ## Method · 方法
 
